@@ -57,7 +57,7 @@
 
 
     <section class="section projects" id="projects">
-      <div class="section-heading project-heading"><div><p class="eyebrow">04 — MES RÉALISATIONS</p><h2>Mes réalisations au fil du temps.</h2><p class="section-desc">Projets personnels, exercices de cours et expérimentations.</p></div><div class="project-count"><b id="project-count">01</b><span>PROJET<br>PRÉSENTÉ</span></div></div>
+      <div class="section-heading project-heading"><div><p class="eyebrow">04 — MES RÉALISATIONS</p><h2>Mes réalisations au fil du temps.</h2><p class="section-desc">Projets personnels, exercices de cours et expérimentations.</p></div><div class="project-count"><b id="project-count">01</b><span>PROJETS<br>PRÉSENTÉS</span></div></div>
       <div class="projects-grid" id="projects-grid"></div>
       <div class="projects-tip"><span>＋</span><div><b>Portfolio évolutif</b><p>Ajoute facilement tes futurs projets dans le tableau <code>projects</code> du fichier <code>script.js</code>.</p></div></div>
     </section>
@@ -70,6 +70,18 @@
     </section>
   </main>
   <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">J</span> CYBERLAB<span class="gold"> BY JIM</span></a><span>Portfolio étudiant · BTS SIO · 2026</span><a href="#home">Retour en haut ↑</a></footer>
+  <dialog class="app-dialog" id="app-dialog" aria-label="Aperçu de l’application SIO Flashcards">
+    <div class="app-dialog-bar">
+      <span><i></i><i></i><i></i> Aperçu — SIO Flashcards</span>
+      <button class="app-dialog-close" type="button" aria-label="Fermer l’aperçu">✕</button>
+    </div>
+    <div class="app-dialog-device">
+      <div class="app-dialog-notch"></div>
+      <iframe id="app-frame" title="Application SIO Flashcards" loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="app-dialog-note">Si l’application ne s’affiche pas ici, <a href="https://jimmyportfolio.github.io/sio-flashcard/" target="_blank" rel="noopener noreferrer">ouvre-la dans un nouvel onglet ↗</a>.</p>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>
